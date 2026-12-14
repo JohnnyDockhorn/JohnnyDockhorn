@@ -52,7 +52,7 @@ Apaixonado por tecnologia, aprendizado contínuo e pelo impacto da comunicação
 * 🧪 **Código Limpo, Testes Fortes - A Essência do TDD** - Knowledge Week TOTVS - 04/setembro/2025
 * 🤖 **IA - O futuro do desenvolvimento de software: será o fim do código como a gente conhece?** - iMasters Coding The Future (Podcast) - 07/abril/2026
 * 📊 **Velocidade é suficiente para medir o uso efetivo de IA em times ágeis?** - Semana da Qualidade TOTVS 2026 - 08/setembro/2026
-* 🤖 **Inteligência Artificial: da dor ao projeto** - Instituto Percorre - 2026
+* 🤖 **Inteligência Artificial: da dor ao projeto** - Instituto Percorre - 05/novembro/2026
 * 🔐 **Código Seguro: OWASP, CVEs e os desafios da engenharia com IA** - TOTVS Developers (Live Code) - 10/dezembro/2026 ([Gravação no YouTube](https://www.youtube.com/watch?v=QMH44fZ0aFk) | [Repositório no GitHub](https://github.com/JohnnyDockhorn/lab-security-engineer))
 
 #### 🎙️ Apresentação, Host e Mediação de Eventos
