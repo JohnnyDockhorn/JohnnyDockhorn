@@ -1,6 +1,6 @@
 # 👋 Olá! Eu sou Johnny
 
-🌍 **Prefere Inglês?** [Clique aqui para a versão em inglês](README-en.md)
+🌍 **Prefere Inglês?** [Clique aqui para a versão em inglês](README.en.md)
 
 ### 💡 Engenheiro de Software | Palestrante | Especialista em Comunicação e Aprendizado Contínuo
 
