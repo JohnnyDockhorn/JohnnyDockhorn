@@ -1,70 +1,82 @@
-# 👋 Hello! I'm Johnny  
+# 👋 Hello! I'm Johnny
 
-🌍 **Prefere Português?** [Clique aqui para a versão em português](README.md)  
+🌍 **Prefer Portuguese?** [Click here for the Portuguese version](README.md)
 
 ### 💡 Software Engineer | Speaker | Communication & Lifelong Learning Specialist
 
-Passionate about technology, continuous learning, and the impact of communication on agile teams.  
-🚀 I share knowledge about **Software Engineering, AI, Communication, and Productivity** at events, training sessions, and conferences.  
+Passionate about technology, continuous learning, and the impact of communication on agile teams.
+
+🚀 I share knowledge about **Software Engineering, Artificial Intelligence, Communication, and Productivity** through talks, training sessions, podcasts, and community events.
 
 ---
 
-## 🏆 **My Expertise**  
+## 🏆 My Expertise
+
 ✔️ **Software Engineering:** .NET Core, ASP.NET, Microservices, RabbitMQ, Azure DevOps, SQL Server, MongoDB  
 ✔️ **Communication & Soft Skills:** Effective dialogue, influence, and persuasion for agile teams  
-✔️ **Artificial Intelligence:** Natural language models, computer vision, automation  
-✔️ **Productivity & Continuous Learning:** Lifelong Learning and Time Management  
+✔️ **Artificial Intelligence:** Large Language Models (LLMs), computer vision, and automation  
+✔️ **Productivity & Continuous Learning:** Lifelong Learning and Time Management
 
 ---
 
-## 🎤 **Talks & Events**  
+## 🎤 Talks, Training & Events
 
-#### 🎓 **Lifelong Learning e Aprendizado Contínuo**  
-- 🏫 **Lifelong Learning - Voluntariado IOS** - 11/novembro/2022  
-- 🎓 **Lifelong Learning - Aprendizado Contínuo - Knowledge Week TOTVS** - 25/abril/2023  
-- 🏫 **Lifelong Learning - Fórum de Aprendizagem - Universidade TOTVS** - 08/maio/2024  
+#### 🎓 Lifelong Learning & Continuous Learning
 
-#### 💬 **Comunicação e Soft Skills**  
-- 🗣️ **Comunicação - A Maior Soft Skill - Semana da Agilidade 2023** - 10/maio/2023  
-- 🗣️ **Comunicação Clara e Assertiva - Voluntariado IOS** - 14/maio/2024  
-- 🗣️ **Comunicação Clara e Assertiva - Voluntariado IOS** - 28/maio/2024  
-- 🎤 **Comunicação para Equipes Ágeis - Knowledge Week TOTVS** - 30/agosto/2024  
-- 💡 **Comunicação Inteligente: IA vs. Interação Humana - Semana da Qualidade 2024** - 20/setembro/2024  
+* 🏫 **Lifelong Learning** - IOS Volunteering Program - Nov 11, 2022
+* 🎓 **Lifelong Learning - Continuous Learning** - TOTVS Knowledge Week - Apr 25, 2023
+* 🏫 **Lifelong Learning - Learning Forum** - TOTVS University - May 8, 2024
 
-#### 🚀 **Produtividade e Gestão de Tempo**  
-- ⏳ **Produtividade para uma Carreira em Movimento - Semana da Qualidade 2023** - 20/setembro/2023  
-- ⏳ **Gestão de Tempo e Produtividade - Voluntariado IOS** - 21/novembro/2023  
+#### 💬 Communication & Soft Skills
 
-#### 🔥 **Influência, Persuasão e Equipes Ágeis**  
-- 🎯 **Como Persuasão e Influência Moldam Equipes Ágeis - Semana da Agilidade 2024** - 16/maio/2024  
-- 🎯 **Como Persuasão e Influência Moldam Equipes Ágeis - TOTVS Developers** - 26/setembro/2024  
+* 🗣️ **Communication - The Most Important Soft Skill** - Agile Week 2023 - May 10, 2023
+* 🗣️ **Clear and Assertive Communication** - IOS Volunteering Program - May 14, 2024
+* 🗣️ **Clear and Assertive Communication** - IOS Volunteering Program - May 28, 2024
+* 🎤 **Communication for Agile Teams** - TOTVS Knowledge Week - Aug 30, 2024
+* 💡 **Smart Communication: AI vs. Human Interaction** - Quality Week 2024 - Sep 20, 2024
 
-#### 🛡️ **Tecnologia e Segurança em Desenvolvimento**  
-- 🔐 **Secure Code Review - Semana DevSecOps 2024** - 11/abril/2024  
-- 🛠️ **Microsserviços e a Cultura DevOps - Podcast TOTVS Developers** - 28/outubro/2024      
-- 🧪 **Código Limpo, Testes Fortes - A Essência do TDD - Knowledge Week TOTVS** - 04/setembro/2025  
-- 🤖 **IA - O futuro do desenvolvimento de software — será o fim do código como a gente conhece? - iMasters Coding The Future (Podcast)** - 07/abril/2026
-- 📊 **Velocidade é suficiente para medir o uso efetivo de IA em times ágeis? - Semana da Qualidade TOTVS 2026** - 08/setembro/2026
+#### 🚀 Productivity & Time Management
 
-#### 🚛 **CT-e: Conhecimento de Transporte Eletrônico**  
-- 📦 **CT-e: Conceitos Principais e Aplicações no TOTVS Transmite - Knowledge Week TOTVS** - 05/fevereiro/2025    
+* ⏳ **Productivity for a Career in Motion** - Quality Week 2023 - Sep 20, 2023
+* ⏳ **Time Management & Productivity** - IOS Volunteering Program - Nov 21, 2023
 
-#### 🧾 **NFS-e: Notas Fiscais de Serviço Eletrônico**  
-- 📝 **Sincronismo de NFS-e com Prestadores no TOTVS Transmite - Knowledge Week TOTVS** - 05/maio/2025 
+#### 🔥 Influence, Persuasion & Agile Teams
 
-#### 💼 **Carreira como Engenheiro de Software**
-- 🎓 **Construindo uma Carreira na Área de Tecnologia + IA - ETEC Prof° Basilides de Godoy** - 10/junho/2025
+* 🎯 **How Persuasion and Influence Shape Agile Teams** - Agile Week 2024 - May 16, 2024
+* 🎯 **How Persuasion and Influence Shape Agile Teams** - TOTVS Developers - Sep 26, 2024
 
+#### 🛡️ Technology, AI & Software Engineering
+
+* 🔐 **Secure Code Review** - DevSecOps Week 2024 - Apr 11, 2024
+* 🛠️ **Microservices and the DevOps Culture** - TOTVS Developers Podcast - Oct 28, 2024
+* 🧪 **Clean Code, Strong Tests - The Essence of TDD** - TOTVS Knowledge Week - Sep 4, 2025
+* 🤖 **AI - The Future of Software Development: Is It the End of Coding as We Know It?** - iMasters Coding The Future (Podcast) - Apr 7, 2026
+* 📊 **Is Speed Enough to Measure the Effective Use of AI in Agile Teams?** - TOTVS Quality Week 2026 - Sep 8, 2026
+* 🤖 **Artificial Intelligence: From Challenge to Project** - Instituto Percorre - 2026
+* 🔐 **Secure Code: OWASP, CVEs, and the Challenges of AI-Driven Software Engineering** - TOTVS Developers (Live Code) - Dec 10, 2026 ([YouTube Recording](https://www.youtube.com/watch?v=QMH44fZ0aFk) | [GitHub Repository](https://github.com/JohnnyDockhorn/lab-security-engineer))
+
+#### 🎙️ Event Hosting & Facilitation
+
+* 🎙️ **Host** — Agility with AI in Command: Orchestrating Multiple Agents to Build Software with Built-in Quality — TOTVS Developers (Live Code) — Sep 24, 2026
+
+#### 🚛 CT-e: Electronic Transport Document
+
+* 📦 **CT-e: Key Concepts and Applications in TOTVS Transmite** - TOTVS Knowledge Week - Feb 5, 2025
+
+#### 🧾 NFS-e: Electronic Service Invoice
+
+* 📝 **NFS-e Synchronization with Service Providers in TOTVS Transmite** - TOTVS Knowledge Week - May 5, 2025
+
+#### 💼 Software Engineering Career
+
+* 🎓 **Building a Career in Technology + AI** - ETEC Prof. Basilides de Godoy - Jun 10, 2025
 
 ---
 
----
+## 🌐 Find Me Online
 
----
-
-## 🌐 **Find me online**  
 🔗 [LinkedIn](https://br.linkedin.com/in/johnnye31dockhorn)  
 🔗 [GitHub](https://github.com/JohnnyDockhorn)  
-🔗 [Medium](https://medium.com/@johnny.dockhorn)    
+🔗 [Medium](https://medium.com/@johnny.dockhorn)
 
-📩 **Open to collaborations, talks, and discussions on technology!**  
+📩 **Open to collaborations, speaking opportunities, training sessions, and discussions about technology!**
